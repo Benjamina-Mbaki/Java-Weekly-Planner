@@ -13,5 +13,6 @@ This project is a Java-based console application that takes user input to displa
 
 ## Sample Activities
 *   **Sunday:** Go to church
-*   **Saturday:** Go to Coachella
-*
+*   **Saturday:** Go to the mall
+  
+
