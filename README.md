@@ -15,4 +15,13 @@ This project is a Java-based console application that takes user input to displa
 *   **Sunday:** Go to church
 *   **Saturday:** Go to the mall
   
+👩‍💻 Author
+
+Benjamina Mbaki
+
+As I continue learning programming and software development. 💜
+
+---
+
+⭐ If you enjoyed this project, feel free to check out my other projects!
 
